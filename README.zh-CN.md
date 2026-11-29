@@ -2,7 +2,7 @@
 
 # 你好，我是 Alex
 
-**AI 产品经理，在 [AirJelly](https://airjelly.ai) 负责 Agent Context 方向。**
+**AI 产品经理。[AirJelly](https://www.airjelly.ai/zh-hans) 2.0 核心产品经理之一。**
 
 `Agent Context` · `Memory` · `Proactive AI` · `Product Systems`
 
@@ -27,7 +27,10 @@
 
 ## 我在做什么
 
-在 **AirJelly**，我负责 Agent Context 方向：把用户分散的 Context 整合起来，让 Codex、Claude Code 这类外部 Agent 掌握与当前任务相关的信息，同时让用户看得到、控制得了具体交出了什么。
+在 **AirJelly**，我参与搭建 2.0 产品体系，主要负责两部分：
+
+- **[Context Consumption（上下文消费）](https://alexliu072903-bit.github.io/alexliu.readme/projects/airjelly/?lang=zh-CN#context-consumption)**：把用户分散的工作背景提供给 Codex、Claude Code 等外部 Agent，覆盖 Context 组装、相关性排序、访问控制和用户可见性。
+- **[商业化](https://alexliu072903-bit.github.io/alexliu.readme/projects/airjelly/?lang=zh-CN#monetization)**：套餐权益、定价与试用、积分规则、支付订阅和存量用户迁移，推进方案评审、跨团队实施与上线验收。
 
 我关心的是：当 AI 需要理解过去的决定、在正确时机采取行动，并把高影响的选择留给用户时，产品应该怎样工作。
 
@@ -39,46 +42,43 @@
 
 ## 写作
 
-**[Personal Agent 之后：Work、Lifestyle 与 Entertainment](https://alexliu072903-bit.github.io/alexliu.readme/writing/after-personal-agents/)**
+**[Personal Agent 之后：Work、Lifestyle 与 Entertainment](https://alexliu072903-bit.github.io/alexliu.readme/writing/after-personal-agents/?lang=zh-CN)**
 
 Work Agent 正把逻辑从“给专业人配 Agent”反转为“给 Agent 配合适的人”；由此产生的自我提升需求，可能继续推动 Lifestyle 与 Entertainment。
 
-**[技术会退到幕后，但习惯会留下](https://alexliu072903-bit.github.io/alexliu.readme/writing/technology-fades-habits-remain/)**
+**[技术会退到幕后，但习惯会留下](https://alexliu072903-bit.github.io/alexliu.readme/writing/technology-fades-habits-remain/?lang=zh-CN)**
 
 AI 可以在几个月里让操作消失，却可能把邮箱、付费和工作习惯留给一代人二十年。
 
-**[AI 应用会活下来，但不会以现在的方式](https://alexliu072903-bit.github.io/alexliu.readme/writing/ai-applications-will-survive/)**
+**[AI 应用会活下来，但不会以现在的方式](https://alexliu072903-bit.github.io/alexliu.readme/writing/ai-applications-will-survive/?lang=zh-CN)**
 
 模型会继续吞掉今天的功能，但基础设施不会自动发明属于 AI 时代的产品。
 
-**[两个飞轮：AI 创业公司的管理模型](https://alexliu072903-bit.github.io/alexliu.readme/writing/two-flywheels/)**
+**[两个飞轮：AI 创业公司的管理模型](https://alexliu072903-bit.github.io/alexliu.readme/writing/two-flywheels/?lang=zh-CN)**
 
 一次偶然的办公室调动，让我看到一家公司怎样同时保护当下交付和面向未来的探索。
 
-## 四个核心开源项目
+## 开源项目与 Skills
 
-这些项目来自上面的工作、研究与写作，也把其中一部分方法变成了可以查看和复用的 Skill、协议与工具。
+从实际工作和个人需求中整理出的四个项目，支持不同 Agent 的使用方式。
 
-| [Cairn Context](https://github.com/alexliu072903-bit/cairn-context) | [Evidence-First Personal Site](https://github.com/alexliu072903-bit/evidence-first-personal-site) |
+| [Cairn Context](https://github.com/alexliu072903-bit/cairn-context) | [Telegram Mini App Fastbuild](https://github.com/alexliu072903-bit/tg-miniapp-fastbuild) |
 | --- | --- |
-| [![Cairn Context 机制图](https://raw.githubusercontent.com/alexliu072903-bit/cairn-context/main/docs/assets/mechanism.zh.svg)](https://github.com/alexliu072903-bit/cairn-context) | [![Evidence-First Personal Site 机制图](https://raw.githubusercontent.com/alexliu072903-bit/evidence-first-personal-site/main/docs/assets/mechanism.zh.svg)](https://github.com/alexliu072903-bit/evidence-first-personal-site) |
-| 让新开的 Agent session 只找回与当前任务相关、已经确认过的项目决定。 | 从真实公开证据构建或改版个人网站，并让用户明确控制公开边界。 |
+| [![老账册、放大镜与蓝色小笔记本](https://raw.githubusercontent.com/alexliu072903-bit/cairn-context/main/docs/assets/cover.webp)](https://github.com/alexliu072903-bit/cairn-context) | [![纸飞机、手机与部署组件](https://raw.githubusercontent.com/alexliu072903-bit/tg-miniapp-fastbuild/main/docs/assets/cover.webp)](https://github.com/alexliu072903-bit/tg-miniapp-fastbuild) |
+| 项目决定留在自己的仓库。先用已有 Context，不足时从索引找到相关原文。 | Telegram Mini App 指南，配有可运行的前后端示例、Webhook 校验和可选 quiz。 |
 
-| [Mechanism Illustration Skill](https://github.com/alexliu072903-bit/mechanism-illustration-skill) | [Telegram Mini App Fastbuild](https://github.com/alexliu072903-bit/tg-miniapp-fastbuild) |
+| [Obsidian AI Starter](https://github.com/alexliu072903-bit/obsidian-ai-starter) | [Obsidian Git Sync](https://github.com/alexliu072903-bit/obsidian-git-sync-skill) |
 | --- | --- |
-| [![Mechanism Illustration 工作流](https://raw.githubusercontent.com/alexliu072903-bit/mechanism-illustration-skill/main/examples/mechanism-illustration.zh.svg)](https://github.com/alexliu072903-bit/mechanism-illustration-skill) | [![Telegram Mini App 部署机制图](https://raw.githubusercontent.com/alexliu072903-bit/tg-miniapp-fastbuild/main/docs/assets/mechanism.zh.svg)](https://github.com/alexliu072903-bit/tg-miniapp-fastbuild) |
-| 把已经确认的流程稳定渲染成图形层与中英双语文字层分离的 SVG。 | 一步步完成 BotFather、GitHub、Railway 与 Webhook 的 Telegram Mini App 生产部署。 |
+| [![打开的笔记本与终端、对话侧栏](https://raw.githubusercontent.com/alexliu072903-bit/obsidian-ai-starter/main/docs/assets/cover.webp)](https://github.com/alexliu072903-bit/obsidian-ai-starter) | [![所选文件夹通过版本链连接 GitHub 归档](https://raw.githubusercontent.com/alexliu072903-bit/obsidian-git-sync-skill/main/docs/assets/cover.webp)](https://github.com/alexliu072903-bit/obsidian-git-sync-skill) |
+| 把 Pi coding agent 接入已有 Obsidian vault，支持 Windows/macOS，保留自定义设置。 | 全量或指定文件夹同步到 GitHub，先核对范围、可达历史与已有 Git 状态。 |
 
-## 其他开源项目
-
-- [Obsidian AI Starter](https://github.com/alexliu072903-bit/obsidian-ai-starter)：把 Pi coding Agent 安装到已有 Obsidian vault。
-- [Obsidian Git Sync](https://github.com/alexliu072903-bit/obsidian-git-sync-skill)：同步 Obsidian vault 到 GitHub，同时由用户决定哪些内容可以离开本地。
+[项目说明与当前状态](https://alexliu072903-bit.github.io/alexliu.readme/projects/?lang=zh-CN#open-source)
 
 ## 联系我
 
 <p>
-  <a href="https://alexliu072903-bit.github.io/alexliu.readme/"><img src="https://img.shields.io/badge/个人网站-579260?style=flat-square" alt="个人网站" /></a>
-  <a href="https://alexliu072903-bit.github.io/alexliu.readme/about/"><img src="https://img.shields.io/badge/关于我-596158?style=flat-square" alt="关于我" /></a>
+  <a href="https://alexliu072903-bit.github.io/alexliu.readme/?lang=zh-CN"><img src="https://img.shields.io/badge/个人网站-579260?style=flat-square" alt="个人网站" /></a>
+  <a href="https://alexliu072903-bit.github.io/alexliu.readme/about/?lang=zh-CN"><img src="https://img.shields.io/badge/关于我-596158?style=flat-square" alt="关于我" /></a>
   <a href="https://alexliu072903-bit.github.io/alexliu.readme/resume/alex-liu-chinese-resume.pdf"><img src="https://img.shields.io/badge/简历-d95335?style=flat-square" alt="简历" /></a>
   <a href="mailto:alexliu072903@gmail.com"><img src="https://img.shields.io/badge/邮箱-596158?style=flat-square" alt="邮箱" /></a>
 </p>

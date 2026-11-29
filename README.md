@@ -2,7 +2,7 @@
 
 # Hi, I'm Alex
 
-**AI Product Manager working on Agent Context at [AirJelly](https://airjelly.ai).**
+**AI Product Manager. One of the core product managers of [AirJelly](https://www.airjelly.ai) 2.0.**
 
 `Agent Context` · `Memory` · `Proactive AI` · `Product Systems`
 
@@ -27,7 +27,10 @@
 
 ## What I'm working on
 
-At **AirJelly**, I work on Agent Context: bringing a user's scattered Context together so external Agents such as Codex and Claude Code can see what matters to the current task, while the user can still inspect and control exactly what is handed over.
+At **AirJelly**, I help shape the 2.0 product system and work on two areas:
+
+- **[Context Consumption](https://alexliu072903-bit.github.io/alexliu.readme/projects/airjelly/?lang=en#context-consumption)**: bringing scattered work context to external Agents such as Codex and Claude Code, covering composition, relevance ranking, access control, and user visibility.
+- **[Monetization](https://alexliu072903-bit.github.io/alexliu.readme/projects/airjelly/?lang=en#monetization)**: plans and entitlements, pricing and trials, credit rules, payments and subscriptions, and existing-user migration, from proposal review through cross-team delivery and release acceptance.
 
 The question I keep returning to is this: when AI needs to understand prior decisions, act at the right moment, and leave consequential choices with the user, how should the product work?
 
@@ -55,29 +58,26 @@ Models will keep absorbing today's features, but infrastructure does not invent 
 
 A small office move showed me how a company can protect present delivery and future exploration without forcing them into the same daily rhythm.
 
-## Four core open-source projects
+## Open source & Skills
 
-These projects grew out of the work, research, and writing above. They turn parts of that practice into inspectable and reusable Skills, protocols, and tools.
+Four projects drawn from practical work and personal needs, with workflows for different Agents.
 
-| [Cairn Context](https://github.com/alexliu072903-bit/cairn-context) | [Evidence-First Personal Site](https://github.com/alexliu072903-bit/evidence-first-personal-site) |
+| [Cairn Context](https://github.com/alexliu072903-bit/cairn-context) | [Telegram Mini App Fastbuild](https://github.com/alexliu072903-bit/tg-miniapp-fastbuild) |
 | --- | --- |
-| [![Cairn Context mechanism diagram](https://raw.githubusercontent.com/alexliu072903-bit/cairn-context/main/docs/assets/mechanism.en.svg)](https://github.com/alexliu072903-bit/cairn-context) | [![Evidence-First Personal Site mechanism diagram](https://raw.githubusercontent.com/alexliu072903-bit/evidence-first-personal-site/main/docs/assets/mechanism.en.svg)](https://github.com/alexliu072903-bit/evidence-first-personal-site) |
-| Lets a fresh Agent session recover only the confirmed project decisions relevant to the task. | Builds or revises a personal site from public evidence, with explicit publication boundaries. |
+| [![An open ledger, magnifying glass and small blue notebook](https://raw.githubusercontent.com/alexliu072903-bit/cairn-context/main/docs/assets/cover.webp)](https://github.com/alexliu072903-bit/cairn-context) | [![A paper plane and phone beside deployment components](https://raw.githubusercontent.com/alexliu072903-bit/tg-miniapp-fastbuild/main/docs/assets/cover.webp)](https://github.com/alexliu072903-bit/tg-miniapp-fastbuild) |
+| Project decisions stay in your own repository. Use existing Context first; when it is insufficient, follow the index to relevant originals. | A Telegram Mini App guide with runnable backend/frontend examples, webhook checks, and an optional quiz. |
 
-| [Mechanism Illustration Skill](https://github.com/alexliu072903-bit/mechanism-illustration-skill) | [Telegram Mini App Fastbuild](https://github.com/alexliu072903-bit/tg-miniapp-fastbuild) |
+| [Obsidian AI Starter](https://github.com/alexliu072903-bit/obsidian-ai-starter) | [Obsidian Git Sync](https://github.com/alexliu072903-bit/obsidian-git-sync-skill) |
 | --- | --- |
-| [![Mechanism Illustration workflow](https://raw.githubusercontent.com/alexliu072903-bit/mechanism-illustration-skill/main/examples/mechanism-illustration.en.svg)](https://github.com/alexliu072903-bit/mechanism-illustration-skill) | [![Telegram Mini App deployment mechanism](https://raw.githubusercontent.com/alexliu072903-bit/tg-miniapp-fastbuild/main/docs/assets/mechanism.en.svg)](https://github.com/alexliu072903-bit/tg-miniapp-fastbuild) |
-| Turns documented workflows into deterministic bilingual SVG mechanism diagrams. | A step-by-step Skill for deploying a Telegram Mini App through BotFather, GitHub, Railway, and Webhooks. |
+| [![An open notebook with a terminal and chat sidebar](https://raw.githubusercontent.com/alexliu072903-bit/obsidian-ai-starter/main/docs/assets/cover.webp)](https://github.com/alexliu072903-bit/obsidian-ai-starter) | [![Selected folders connected to a GitHub archive](https://raw.githubusercontent.com/alexliu072903-bit/obsidian-git-sync-skill/main/docs/assets/cover.webp)](https://github.com/alexliu072903-bit/obsidian-git-sync-skill) |
+| Install the Pi coding agent in an existing Obsidian vault on Windows or macOS, preserving custom settings. | Sync selected folders or a full vault to GitHub, with checks for scope, reachable history, and existing Git state. |
 
-## Other open-source projects
-
-- [Obsidian AI Starter](https://github.com/alexliu072903-bit/obsidian-ai-starter): install the Pi coding Agent inside an existing Obsidian vault.
-- [Obsidian Git Sync](https://github.com/alexliu072903-bit/obsidian-git-sync-skill): sync an Obsidian vault to GitHub while choosing what may leave the machine.
+[Project details and current status](https://alexliu072903-bit.github.io/alexliu.readme/projects/?lang=en#open-source)
 
 ## Get in touch
 
 <p>
-  <a href="https://alexliu072903-bit.github.io/alexliu.readme/"><img src="https://img.shields.io/badge/Personal_site-579260?style=flat-square" alt="Personal site" /></a>
+  <a href="https://alexliu072903-bit.github.io/alexliu.readme/?lang=en"><img src="https://img.shields.io/badge/Personal_site-579260?style=flat-square" alt="Personal site" /></a>
   <a href="https://alexliu072903-bit.github.io/alexliu.readme/about/?lang=en"><img src="https://img.shields.io/badge/About-596158?style=flat-square" alt="About" /></a>
   <a href="https://alexliu072903-bit.github.io/alexliu.readme/resume/alex-liu-english-cv.pdf"><img src="https://img.shields.io/badge/CV-d95335?style=flat-square" alt="CV" /></a>
   <a href="mailto:alexliu072903@gmail.com"><img src="https://img.shields.io/badge/Email-596158?style=flat-square" alt="Email" /></a>
